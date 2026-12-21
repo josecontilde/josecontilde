@@ -19,6 +19,8 @@ I like building things in **Go**. Here are two projects you can poke around in. 
 
 ## GitHub activity
 
+<a href="https://github.com/josecontilde#contribution-activity"><img src="https://ghchart.rshah.org/josecontilde" alt="GitHub contribution calendar for Jose Veliz" width="100%"></a>
+
 <a href="https://github.com/josecontilde?tab=overview"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=josecontilde&amp;theme=github_dark" alt="GitHub statistics for Jose Veliz" width="340"></a>
 <a href="https://github.com/josecontilde?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=josecontilde&amp;theme=github_dark" alt="Top languages by repository for Jose Veliz" width="340"></a>
 
