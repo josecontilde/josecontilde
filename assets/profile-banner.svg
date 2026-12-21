@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" role="img" aria-labelledby="title">
+  <title id="title">Backend, web and mobile development. Go, Java and TypeScript.</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#14243a"/>
+    </linearGradient>
+    <linearGradient id="trace">
+      <stop stop-color="#58a6ff" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#79e2cf"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .signal {
+      animation: pulse 2.2s ease-out 2;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0; transform: scale(1); }
+      22% { opacity: .8; }
+      80% { opacity: 0; transform: scale(2.8); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal { animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="798" height="178" rx="18" fill="url(#background)" stroke="#2c3e55"/>
+  <path d="M505 47h96l24 24h114M477 135h113l24-24h125" fill="none" stroke="#2d4663" stroke-width="2"/>
+  <path d="M515 91h106l19-20h52" fill="none" stroke="url(#trace)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="692" cy="71" r="7" class="signal" fill="none" stroke="#79e2cf" stroke-width="1.5" opacity="0"/>
+  <circle cx="692" cy="71" r="4" fill="#79e2cf"/>
+  <circle cx="739" cy="111" r="3" fill="#58a6ff"/>
+
+  <text x="36" y="61" fill="#79e2cf" font-family="monospace" font-size="17" letter-spacing="3">BACKEND · WEB · MOBILE</text>
+  <text x="35" y="119" fill="#ecf3fb" font-family="system-ui, sans-serif" font-size="43" font-weight="700">Go / Java / TypeScript</text>
+</svg>
