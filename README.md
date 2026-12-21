@@ -1,12 +1,12 @@
-# Jose Veliz
+# Hey, I'm Jose 👋
 
 <img src="./assets/profile-banner.svg" alt="Backend, web and mobile development. Go, Java and TypeScript." width="100%">
 
-I'm a full-stack and mobile developer based in Peru. I build APIs, connect business systems, and ship offline-first apps that sync when they're back online.
+I'm a full-stack and mobile dev from Peru. I build APIs, connect business systems, and make offline-first apps. Lose the signal? Keep working. The app can catch up later.
 
 ## Go & Java
 
-I work on backend projects in **Go** and explore **Java** for backend development.
+I like building things in **Go**. Here are two projects you can poke around in. I'm also exploring what I can build with **Java**. ☕
 
 - [matrix-api](https://github.com/josecontilde/matrix-api) · Go API for matrix rotation and QR decomposition.
 - [simplebank-server](https://github.com/josecontilde/simplebank-server) · Go banking project with a PostgreSQL data layer.
