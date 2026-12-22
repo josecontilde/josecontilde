@@ -1,38 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" role="img" aria-labelledby="title">
-  <title id="title">Backend, web and mobile development. APIs, integrations and offline-first apps.</title>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#14243a"/>
-    </linearGradient>
-    <linearGradient id="trace">
-      <stop stop-color="#58a6ff" stop-opacity="0.15"/>
-      <stop offset="1" stop-color="#79e2cf"/>
-    </linearGradient>
-  </defs>
-  <style>
-    .signal {
-      animation: pulse 2.2s ease-out 2;
-      transform-box: fill-box;
-      transform-origin: center;
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 0; transform: scale(1); }
-      22% { opacity: .8; }
-      80% { opacity: 0; transform: scale(2.8); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .signal { animation: none; }
-    }
-  </style>
-
-  <rect x="1" y="1" width="798" height="178" rx="18" fill="url(#background)" stroke="#2c3e55"/>
-  <path d="M505 47h96l24 24h114M477 135h113l24-24h125" fill="none" stroke="#2d4663" stroke-width="2"/>
-  <path d="M515 91h106l19-20h52" fill="none" stroke="url(#trace)" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="692" cy="71" r="7" class="signal" fill="none" stroke="#79e2cf" stroke-width="1.5" opacity="0"/>
-  <circle cx="692" cy="71" r="4" fill="#79e2cf"/>
-  <circle cx="739" cy="111" r="3" fill="#58a6ff"/>
-
-  <text x="36" y="61" fill="#79e2cf" font-family="monospace" font-size="17" letter-spacing="3">BACKEND · WEB · MOBILE</text>
-  <text x="35" y="119" fill="#ecf3fb" font-family="system-ui, sans-serif" font-size="34" font-weight="700">APIs · Offline-first</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" role="img" aria-labelledby="title">
+<title id="title">Lose the signal? Keep working. APIs, integrations and offline-first apps.</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#14243a"/></linearGradient></defs>
+<style>
+text{font-family:system-ui,-apple-system,Segoe UI,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@keyframes on{0%{opacity:1}30%{opacity:1}31%{opacity:0}100%{opacity:0}}
+@keyframes off{0%{opacity:0}30%{opacity:0}31%{opacity:1}64%{opacity:1}65%{opacity:0}100%{opacity:0}}
+@keyframes sync{0%{opacity:0}64%{opacity:0}65%{opacity:1}100%{opacity:1}}
+.on{animation:on 10s linear infinite}
+.off{animation:off 10s linear infinite}
+.sync{animation:sync 10s linear infinite}
+@keyframes live0{0%{opacity:0;transform:translateX(0)}2%{opacity:0;transform:translateX(0)}3%{opacity:1}12%{opacity:1;transform:translateX(168px)}13%{opacity:0;transform:translateX(168px)}100%{opacity:0;transform:translateX(168px)}}
+.live0{animation:live0 10s linear infinite}
+@keyframes live1{0%{opacity:0;transform:translateX(0)}10%{opacity:0;transform:translateX(0)}11%{opacity:1}20%{opacity:1;transform:translateX(168px)}21%{opacity:0;transform:translateX(168px)}100%{opacity:0;transform:translateX(168px)}}
+.live1{animation:live1 10s linear infinite}
+@keyframes live2{0%{opacity:0;transform:translateX(0)}18%{opacity:0;transform:translateX(0)}19%{opacity:1}28%{opacity:1;transform:translateX(168px)}29%{opacity:0;transform:translateX(168px)}100%{opacity:0;transform:translateX(168px)}}
+.live2{animation:live2 10s linear infinite}
+@keyframes live3{0%{opacity:0;transform:translateX(0)}88%{opacity:0;transform:translateX(0)}89%{opacity:1}98%{opacity:1;transform:translateX(168px)}99%{opacity:0;transform:translateX(168px)}100%{opacity:0;transform:translateX(168px)}}
+.live3{animation:live3 10s linear infinite}
+@keyframes q0{0%{opacity:0;transform:translate(0,-18px)}36%{opacity:0;transform:translate(0,-18px)}39%{opacity:1;transform:translate(0,0)}67%{opacity:1;transform:translate(0,0)}73%{opacity:1;transform:translate(190px,-44px)}75%{opacity:0;transform:translate(190px,-44px)}100%{opacity:0;transform:translate(190px,-44px)}}
+.q0{animation:q0 10s linear infinite}
+@keyframes q1{0%{opacity:0;transform:translate(0,-18px)}45%{opacity:0;transform:translate(0,-18px)}48%{opacity:1;transform:translate(0,0)}72%{opacity:1;transform:translate(0,0)}78%{opacity:1;transform:translate(168px,-44px)}80%{opacity:0;transform:translate(168px,-44px)}100%{opacity:0;transform:translate(168px,-44px)}}
+.q1{animation:q1 10s linear infinite}
+@keyframes q2{0%{opacity:0;transform:translate(0,-18px)}54%{opacity:0;transform:translate(0,-18px)}57%{opacity:1;transform:translate(0,0)}77%{opacity:1;transform:translate(0,0)}83%{opacity:1;transform:translate(146px,-44px)}85%{opacity:0;transform:translate(146px,-44px)}100%{opacity:0;transform:translate(146px,-44px)}}
+.q2{animation:q2 10s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="798" height="218" rx="18" fill="url(#bg)" stroke="#2c3e55"/>
+<text class="mono" x="36" y="52" fill="#79e2cf" font-size="14" letter-spacing="3">BACKEND · WEB · MOBILE</text>
+<text x="35" y="105" fill="#ecf3fb" font-size="36" font-weight="700">Lose the signal?</text>
+<text x="35" y="148" fill="#79e2cf" font-size="36" font-weight="700">Keep working.</text>
+<text x="36" y="184" fill="#8fa6bf" font-size="15">APIs · integrations · offline-first apps</text>
+<g class="on"><path d="M536 94H704" stroke="#79e2cf" stroke-width="2"/></g>
+<g class="off" opacity="0"><path d="M536 94H600M640 94H704" stroke="#f0a35e" stroke-width="2" stroke-dasharray="6 7"/><path d="M612 86l16 16M628 86l-16 16" stroke="#f0a35e" stroke-width="3" stroke-linecap="round"/></g>
+<g class="sync" opacity="0"><path d="M536 94H704" stroke="#58a6ff" stroke-width="2"/></g>
+<circle class="live0" cx="536" cy="94" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="live1" cx="536" cy="94" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="live2" cx="536" cy="94" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="live3" cx="536" cy="94" r="4" fill="#79e2cf" opacity="0"/>
+<g fill="#0d1117" stroke="#8fa6bf" stroke-width="2"><rect x="490" y="60" width="40" height="68" rx="8"/><rect x="712" y="62" width="52" height="19" rx="4"/><rect x="712" y="85" width="52" height="19" rx="4"/><rect x="712" y="108" width="52" height="19" rx="4"/></g>
+<path d="M504 68h12" stroke="#8fa6bf" stroke-width="2" stroke-linecap="round"/>
+<g fill="#79e2cf"><circle cx="722" cy="71.5" r="2.5"/><circle cx="722" cy="94.500" r="2.5"/><circle cx="722" cy="117.5" r="2.5"/></g>
+<g class="q0" opacity="0"><rect x="526" y="132" width="16" height="16" rx="4" fill="#f0a35e"/></g>
+<g class="q1" opacity="0"><rect x="548" y="132" width="16" height="16" rx="4" fill="#f0a35e"/></g>
+<g class="q2" opacity="0"><rect x="570" y="132" width="16" height="16" rx="4" fill="#f0a35e"/></g>
+<text class="mono on" x="627" y="184" text-anchor="middle" font-size="13" fill="#79e2cf" opacity="1">● online</text>
+<text class="mono off" x="627" y="184" text-anchor="middle" font-size="13" fill="#f0a35e" opacity="0">○ offline · saved locally</text>
+<text class="mono sync" x="627" y="184" text-anchor="middle" font-size="13" fill="#58a6ff" opacity="0">↻ back online · synced</text>
 </svg>
