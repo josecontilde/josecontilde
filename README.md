@@ -2,4 +2,4 @@
 
 <img src="./assets/microservices-banner.svg" alt="Microservices, distributed systems and cloud architecture." width="100%">
 
-I'm a full-stack and mobile developer from Peru. I design APIs and microservices, connect business systems in the cloud, and build offline-first apps. Networks fail and services go down; I build so the work carries on and syncs when they're back.
+I'm a software engineer from Peru, focused on distributed systems and cloud. I design APIs and microservices, integrate business systems, and build offline-first apps. I engineer for failure: networks drop and services go down, so the work has to carry on and sync when they're back.
