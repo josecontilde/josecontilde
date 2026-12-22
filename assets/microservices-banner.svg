@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="title">
+<title id="title">Microservices, distributed systems and cloud: a service fails, events are retained, a replica recovers the backlog.</title>
+<style>
+text{font-family:system-ui,-apple-system,Segoe UI,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@keyframes a1{0%{opacity:0}62%{opacity:0}68%{opacity:1}97%{opacity:1}100%{opacity:0}}
+.a1{animation:a1 12s linear infinite}
+@keyframes a2{0%{opacity:0}33.5%{opacity:0}34%{opacity:1}66%{opacity:1}66.5%{opacity:0}100%{opacity:0}}
+.a2{animation:a2 12s linear infinite}
+@keyframes a3{0%{opacity:0;transform:translateX(0px)}1%{opacity:0;transform:translateX(0px)}1.3%{opacity:1;transform:translateX(0px)}4%{opacity:1;transform:translateX(50px)}4.3%{opacity:0;transform:translateX(50px)}100%{opacity:0;transform:translateX(50px)}}
+.a3{animation:a3 12s linear infinite}
+@keyframes a4{0%{opacity:0;transform:translateX(0px)}5%{opacity:0;transform:translateX(0px)}5.3%{opacity:1;transform:translateX(0px)}8%{opacity:1;transform:translateX(45px)}8.3%{opacity:0;transform:translateX(45px)}100%{opacity:0;transform:translateX(45px)}}
+.a4{animation:a4 12s linear infinite}
+@keyframes a5{0%{opacity:0;transform:translateX(0px)}9%{opacity:0;transform:translateX(0px)}9.3%{opacity:1;transform:translateX(0px)}12%{opacity:1;transform:translateX(59px)}12.3%{opacity:0;transform:translateX(59px)}100%{opacity:0;transform:translateX(59px)}}
+.a5{animation:a5 12s linear infinite}
+@keyframes a6{0%{opacity:0;transform:translateX(0px)}13%{opacity:0;transform:translateX(0px)}13.3%{opacity:1;transform:translateX(0px)}17%{opacity:1;transform:translateX(74px)}17.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a6{animation:a6 12s linear infinite}
+@keyframes a7{0%{opacity:0;transform:translateX(0px)}13%{opacity:0;transform:translateX(0px)}13.3%{opacity:1;transform:translateX(0px)}17%{opacity:1;transform:translateX(74px)}17.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a7{animation:a7 12s linear infinite}
+@keyframes a8{0%{opacity:0;transform:translateX(0px)}21%{opacity:0;transform:translateX(0px)}21.3%{opacity:1;transform:translateX(0px)}24%{opacity:1;transform:translateX(50px)}24.3%{opacity:0;transform:translateX(50px)}100%{opacity:0;transform:translateX(50px)}}
+.a8{animation:a8 12s linear infinite}
+@keyframes a9{0%{opacity:0;transform:translateX(0px)}25%{opacity:0;transform:translateX(0px)}25.3%{opacity:1;transform:translateX(0px)}28%{opacity:1;transform:translateX(45px)}28.3%{opacity:0;transform:translateX(45px)}100%{opacity:0;transform:translateX(45px)}}
+.a9{animation:a9 12s linear infinite}
+@keyframes a10{0%{opacity:0;transform:translateX(0px)}29%{opacity:0;transform:translateX(0px)}29.3%{opacity:1;transform:translateX(0px)}32%{opacity:1;transform:translateX(59px)}32.3%{opacity:0;transform:translateX(59px)}100%{opacity:0;transform:translateX(59px)}}
+.a10{animation:a10 12s linear infinite}
+@keyframes a11{0%{opacity:0;transform:translateX(0px)}33%{opacity:0;transform:translateX(0px)}33.3%{opacity:1;transform:translateX(0px)}37%{opacity:1;transform:translateX(74px)}37.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a11{animation:a11 12s linear infinite}
+@keyframes a12{0%{opacity:0;transform:translateX(0px)}33%{opacity:0;transform:translateX(0px)}33.3%{opacity:1;transform:translateX(0px)}37%{opacity:1;transform:translateX(74px)}37.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a12{animation:a12 12s linear infinite}
+@keyframes a13{0%{opacity:0;transform:translateX(0px)}41%{opacity:0;transform:translateX(0px)}41.3%{opacity:1;transform:translateX(0px)}44%{opacity:1;transform:translateX(50px)}44.3%{opacity:0;transform:translateX(50px)}100%{opacity:0;transform:translateX(50px)}}
+.a13{animation:a13 12s linear infinite}
+@keyframes a14{0%{opacity:0;transform:translateX(0px)}45%{opacity:0;transform:translateX(0px)}45.3%{opacity:1;transform:translateX(0px)}48%{opacity:1;transform:translateX(45px)}48.3%{opacity:0;transform:translateX(45px)}100%{opacity:0;transform:translateX(45px)}}
+.a14{animation:a14 12s linear infinite}
+@keyframes a15{0%{opacity:0;transform:translateX(0px)}49%{opacity:0;transform:translateX(0px)}49.3%{opacity:1;transform:translateX(0px)}52%{opacity:1;transform:translateX(59px)}52.3%{opacity:0;transform:translateX(59px)}100%{opacity:0;transform:translateX(59px)}}
+.a15{animation:a15 12s linear infinite}
+@keyframes a16{0%{opacity:0;transform:translateX(0px)}53%{opacity:0;transform:translateX(0px)}53.3%{opacity:1;transform:translateX(0px)}57%{opacity:1;transform:translateX(74px)}57.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a16{animation:a16 12s linear infinite}
+@keyframes a17{0%{opacity:0;transform:translateX(0px)}53%{opacity:0;transform:translateX(0px)}53.3%{opacity:1;transform:translateX(0px)}57%{opacity:1;transform:translateX(74px)}57.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a17{animation:a17 12s linear infinite}
+@keyframes a18{0%{opacity:0;transform:translateX(0px)}61%{opacity:0;transform:translateX(0px)}61.3%{opacity:1;transform:translateX(0px)}64%{opacity:1;transform:translateX(50px)}64.3%{opacity:0;transform:translateX(50px)}100%{opacity:0;transform:translateX(50px)}}
+.a18{animation:a18 12s linear infinite}
+@keyframes a19{0%{opacity:0;transform:translateX(0px)}65%{opacity:0;transform:translateX(0px)}65.3%{opacity:1;transform:translateX(0px)}68%{opacity:1;transform:translateX(45px)}68.3%{opacity:0;transform:translateX(45px)}100%{opacity:0;transform:translateX(45px)}}
+.a19{animation:a19 12s linear infinite}
+@keyframes a20{0%{opacity:0;transform:translateX(0px)}69%{opacity:0;transform:translateX(0px)}69.3%{opacity:1;transform:translateX(0px)}72%{opacity:1;transform:translateX(59px)}72.3%{opacity:0;transform:translateX(59px)}100%{opacity:0;transform:translateX(59px)}}
+.a20{animation:a20 12s linear infinite}
+@keyframes a21{0%{opacity:0;transform:translateX(0px)}73%{opacity:0;transform:translateX(0px)}73.3%{opacity:1;transform:translateX(0px)}77%{opacity:1;transform:translateX(74px)}77.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a21{animation:a21 12s linear infinite}
+@keyframes a22{0%{opacity:0;transform:translateX(0px)}73%{opacity:0;transform:translateX(0px)}73.3%{opacity:1;transform:translateX(0px)}77%{opacity:1;transform:translateX(74px)}77.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a22{animation:a22 12s linear infinite}
+@keyframes a23{0%{opacity:0;transform:translateX(0px)}81%{opacity:0;transform:translateX(0px)}81.3%{opacity:1;transform:translateX(0px)}84%{opacity:1;transform:translateX(50px)}84.3%{opacity:0;transform:translateX(50px)}100%{opacity:0;transform:translateX(50px)}}
+.a23{animation:a23 12s linear infinite}
+@keyframes a24{0%{opacity:0;transform:translateX(0px)}85%{opacity:0;transform:translateX(0px)}85.3%{opacity:1;transform:translateX(0px)}88%{opacity:1;transform:translateX(45px)}88.3%{opacity:0;transform:translateX(45px)}100%{opacity:0;transform:translateX(45px)}}
+.a24{animation:a24 12s linear infinite}
+@keyframes a25{0%{opacity:0;transform:translateX(0px)}89%{opacity:0;transform:translateX(0px)}89.3%{opacity:1;transform:translateX(0px)}92%{opacity:1;transform:translateX(59px)}92.3%{opacity:0;transform:translateX(59px)}100%{opacity:0;transform:translateX(59px)}}
+.a25{animation:a25 12s linear infinite}
+@keyframes a26{0%{opacity:0;transform:translateX(0px)}93%{opacity:0;transform:translateX(0px)}93.3%{opacity:1;transform:translateX(0px)}97%{opacity:1;transform:translateX(74px)}97.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a26{animation:a26 12s linear infinite}
+@keyframes a27{0%{opacity:0;transform:translateX(0px)}93%{opacity:0;transform:translateX(0px)}93.3%{opacity:1;transform:translateX(0px)}97%{opacity:1;transform:translateX(74px)}97.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a27{animation:a27 12s linear infinite}
+@keyframes a28{0%{opacity:0;transform:translateX(0px)}13%{opacity:0;transform:translateX(0px)}13.3%{opacity:1;transform:translateX(0px)}17%{opacity:1;transform:translateX(74px)}17.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a28{animation:a28 12s linear infinite}
+@keyframes a29{0%{opacity:0;transform:translateX(0px)}33%{opacity:0;transform:translateX(0px)}33.3%{opacity:1;transform:translateX(0px)}37%{opacity:1;transform:translateX(74px)}37.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a29{animation:a29 12s linear infinite}
+@keyframes a30{0%{opacity:0;transform:translateX(0px)}93%{opacity:0;transform:translateX(0px)}93.3%{opacity:1;transform:translateX(0px)}97%{opacity:1;transform:translateX(74px)}97.3%{opacity:0;transform:translateX(74px)}100%{opacity:0;transform:translateX(74px)}}
+.a30{animation:a30 12s linear infinite}
+@keyframes a31{0%{opacity:0;transform:translateX(0px)}37%{opacity:0;transform:translateX(0px)}39%{opacity:1;transform:translateX(0px)}71%{opacity:1;transform:translateX(0px)}75%{opacity:1;transform:translateX(61px)}75.5%{opacity:0;transform:translateX(61px)}100%{opacity:0;transform:translateX(61px)}}
+.a31{animation:a31 12s linear infinite}
+@keyframes a32{0%{opacity:0;transform:translateX(0px)}53%{opacity:0;transform:translateX(0px)}55%{opacity:1;transform:translateX(0px)}76%{opacity:1;transform:translateX(0px)}80%{opacity:1;transform:translateX(45px)}80.5%{opacity:0;transform:translateX(45px)}100%{opacity:0;transform:translateX(45px)}}
+.a32{animation:a32 12s linear infinite}
+@keyframes a33{0%{opacity:0;transform:translateX(0px)}57%{opacity:0;transform:translateX(0px)}59%{opacity:1;transform:translateX(0px)}81%{opacity:1;transform:translateX(0px)}85%{opacity:1;transform:translateX(29px)}85.5%{opacity:0;transform:translateX(29px)}100%{opacity:0;transform:translateX(29px)}}
+.a33{animation:a33 12s linear infinite}
+@keyframes a34{0%{opacity:1}33%{opacity:1}33.5%{opacity:0}100%{opacity:0}}
+.a34{animation:a34 12s linear infinite}
+@keyframes a35{0%{opacity:0}33.5%{opacity:0}34%{opacity:1}61%{opacity:1}61.5%{opacity:0}100%{opacity:0}}
+.a35{animation:a35 12s linear infinite}
+@keyframes a36{0%{opacity:0}61.5%{opacity:0}62%{opacity:1}70%{opacity:1}70.5%{opacity:0}100%{opacity:0}}
+.a36{animation:a36 12s linear infinite}
+@keyframes a37{0%{opacity:0}70.5%{opacity:0}71%{opacity:1}100%{opacity:1}}
+.a37{animation:a37 12s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="798" height="298" rx="18" fill="#0f1826" stroke="#2c3e55"/>
+<text class="mono" x="30" y="36" fill="#79e2cf" font-size="14" letter-spacing="2">MICROSERVICES · DISTRIBUTED SYSTEMS · CLOUD</text>
+<rect x="128" y="56" width="646" height="196" rx="14" fill="none" stroke="#2d4663" stroke-dasharray="5 6"/><text class="mono" x="142" y="76" font-size="11" fill="#8fa6bf">☁ cloud</text>
+<g stroke="#2d4663" stroke-width="2" fill="none"><path d="M100 154H150M240 154H285M385 154H444M466 104H540M466 154H540M466 214H540M335 173V205M645 104H706M645 154H706"/></g>
+<g ><rect x="30" y="135" width="70" height="38" rx="8" fill="#0d1117" stroke="#8fa6bf" stroke-width="1.5"/><text x="65.0" y="159" text-anchor="middle" font-size="13" fill="#ecf3fb">client</text></g>
+<g ><rect x="150" y="135" width="90" height="38" rx="8" fill="#0d1117" stroke="#8fa6bf" stroke-width="1.5"/><text x="195.0" y="159" text-anchor="middle" font-size="13" fill="#ecf3fb">gateway</text></g>
+<g ><rect x="285" y="135" width="100" height="38" rx="8" fill="#0d1117" stroke="#8fa6bf" stroke-width="1.5"/><text x="335.0" y="159" text-anchor="middle" font-size="13" fill="#ecf3fb">orders</text></g>
+<g fill="#0d1117" stroke="#58a6ff" stroke-width="1.5"><path d="M324 209v16c0 6 22 6 22 0v-16"/><ellipse cx="335" cy="209" rx="11" ry="4"/></g>
+<rect x="444" y="82" width="22" height="154" rx="7" fill="#14243a" stroke="#79e2cf"/><text class="mono" x="455" y="248" text-anchor="middle" font-size="10" fill="#79e2cf">event bus</text>
+<g class="a1" opacity="0"><rect x="548" y="77" width="105" height="38" rx="8" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5"/></g>
+<g ><rect x="540" y="85" width="105" height="38" rx="8" fill="#0d1117" stroke="#8fa6bf" stroke-width="1.5"/><text x="592.5" y="109" text-anchor="middle" font-size="13" fill="#ecf3fb">payments</text></g>
+<g ><rect x="540" y="135" width="105" height="38" rx="8" fill="#0d1117" stroke="#8fa6bf" stroke-width="1.5"/><text x="592.5" y="159" text-anchor="middle" font-size="13" fill="#ecf3fb">inventory</text></g>
+<g ><rect x="540" y="195" width="105" height="38" rx="8" fill="#0d1117" stroke="#8fa6bf" stroke-width="1.5"/><text x="592.5" y="219" text-anchor="middle" font-size="13" fill="#ecf3fb">notify</text></g>
+<g fill="#0d1117" stroke="#58a6ff" stroke-width="1.5"><path d="M706 96v16c0 6 22 6 22 0v-16"/><ellipse cx="717" cy="96" rx="11" ry="4"/></g>
+<g fill="#0d1117" stroke="#58a6ff" stroke-width="1.5"><path d="M706 146v16c0 6 22 6 22 0v-16"/><ellipse cx="717" cy="146" rx="11" ry="4"/></g>
+<g class="a2" opacity="0"><rect x="540" y="85" width="105" height="38" rx="8" fill="#0d1117" stroke="#ff7b72" stroke-width="1.5"/><text x="592.5" y="109" text-anchor="middle" font-size="13" fill="#ecf3fb">payments ✕</text></g>
+<circle class="a3" cx="100" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a4" cx="240" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a5" cx="385" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a6" cx="466" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a7" cx="466" cy="214" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a8" cx="100" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a9" cx="240" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a10" cx="385" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a11" cx="466" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a12" cx="466" cy="214" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a13" cx="100" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a14" cx="240" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a15" cx="385" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a16" cx="466" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a17" cx="466" cy="214" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a18" cx="100" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a19" cx="240" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a20" cx="385" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a21" cx="466" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a22" cx="466" cy="214" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a23" cx="100" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a24" cx="240" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a25" cx="385" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a26" cx="466" cy="154" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a27" cx="466" cy="214" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a28" cx="466" cy="104" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a29" cx="466" cy="104" r="4" fill="#79e2cf" opacity="0"/>
+<circle class="a30" cx="466" cy="104" r="4" fill="#79e2cf" opacity="0"/>
+<rect class="a31" x="479" y="98" width="12" height="12" rx="3" fill="#f0a35e" opacity="0"/>
+<rect class="a32" x="495" y="98" width="12" height="12" rx="3" fill="#f0a35e" opacity="0"/>
+<rect class="a33" x="511" y="98" width="12" height="12" rx="3" fill="#f0a35e" opacity="0"/>
+<text class="mono a34" x="400" y="280" text-anchor="middle" font-size="13" fill="#79e2cf" opacity="1">● healthy · async events, one database per service</text>
+<text class="mono a35" x="400" y="280" text-anchor="middle" font-size="13" fill="#f0a35e" opacity="0">payments down · events retained · orders still accepted</text>
+<text class="mono a36" x="400" y="280" text-anchor="middle" font-size="13" fill="#58a6ff" opacity="0">autoscaling · new replica starting</text>
+<text class="mono a37" x="400" y="280" text-anchor="middle" font-size="13" fill="#79e2cf" opacity="0">↻ recovered · backlog drained, idempotent consumers</text>
+</svg>
