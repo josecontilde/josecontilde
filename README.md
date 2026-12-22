@@ -1,19 +1,25 @@
 # Hey, I'm Jose 👋
 
-<img src="./assets/profile-banner.svg" alt="Backend, web and mobile development. Go, Java and TypeScript." width="100%">
+<img src="./assets/profile-banner.svg" alt="Backend, web and mobile development. APIs, integrations and offline-first apps." width="100%">
 
 I'm a full-stack and mobile dev from Peru. I build APIs, connect business systems, and make offline-first apps. Lose the signal? Keep working. The app can catch up later.
 
-## Go & Java
+## Featured work
 
-I like building things in **Go**. Here are two projects you can poke around in. I'm also exploring what I can build with **Java**. ☕
+### [dbclone](https://github.com/josecontilde/dbclone) · Remote PostgreSQL → local Docker, from the terminal
+- Interactive TUI, plus flags for scripting.
+- Picks container names and ports that don't collide with what you already have.
+- No local `pg_dump` or `psql`: they run from containers matching the remote version.
+- Credentials travel through environment variables, so they don't show up in `ps`.
 
-- [matrix-api](https://github.com/josecontilde/matrix-api) · Go API for matrix rotation and QR decomposition.
-- [simplebank-server](https://github.com/josecontilde/simplebank-server) · Go banking project with a PostgreSQL data layer.
+### [xcross](https://github.com/arxdeus/xcross) · Open source contributions
+xcross builds and runs iOS apps on a real iPhone from Windows or Linux. My merged fixes to its Apple sign-in flow:
+- [Send a client identity that GrandSlam accepts](https://github.com/arxdeus/xcross/pull/323).
+- [Reprovision when the server rejects the saved `adi.pb`](https://github.com/arxdeus/xcross/pull/322).
 
 ## Tech stack
 
-- **Backend** · Go, Java, TypeScript, Node.js, NestJS, Laravel, PostgreSQL
+- **Backend** · TypeScript, Node.js, NestJS, Laravel, PostgreSQL
 - **Web & mobile** · Angular, Flutter, Kotlin
 - **Cloud & delivery** · AWS Lambda, Google Cloud Run, Azure DevOps, Docker
 

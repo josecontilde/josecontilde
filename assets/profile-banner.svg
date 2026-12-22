@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" role="img" aria-labelledby="title">
-  <title id="title">Backend, web and mobile development. Go, Java and TypeScript.</title>
+  <title id="title">Backend, web and mobile development. APIs, integrations and offline-first apps.</title>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#0d1117"/>
@@ -34,5 +34,5 @@
   <circle cx="739" cy="111" r="3" fill="#58a6ff"/>
 
   <text x="36" y="61" fill="#79e2cf" font-family="monospace" font-size="17" letter-spacing="3">BACKEND · WEB · MOBILE</text>
-  <text x="35" y="119" fill="#ecf3fb" font-family="system-ui, sans-serif" font-size="43" font-weight="700">Go / Java / TypeScript</text>
+  <text x="35" y="119" fill="#ecf3fb" font-family="system-ui, sans-serif" font-size="34" font-weight="700">APIs · Offline-first</text>
 </svg>
