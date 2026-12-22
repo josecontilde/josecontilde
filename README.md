@@ -4,25 +4,6 @@
 
 I'm a full-stack and mobile dev from Peru. I build APIs, connect business systems, and make offline-first apps. Lose the signal? Keep working. The app can catch up later.
 
-## Featured work
-
-### [dbclone](https://github.com/josecontilde/dbclone) · Remote PostgreSQL → local Docker, from the terminal
-- Interactive TUI, plus flags for scripting.
-- Picks container names and ports that don't collide with what you already have.
-- No local `pg_dump` or `psql`: they run from containers matching the remote version.
-- Credentials travel through environment variables, so they don't show up in `ps`.
-
-### [xcross](https://github.com/arxdeus/xcross) · Open source contributions
-xcross builds and runs iOS apps on a real iPhone from Windows or Linux. My merged fixes to its Apple sign-in flow:
-- [Send a client identity that GrandSlam accepts](https://github.com/arxdeus/xcross/pull/323).
-- [Reprovision when the server rejects the saved `adi.pb`](https://github.com/arxdeus/xcross/pull/322).
-
-## Tech stack
-
-- **Backend** · TypeScript, Node.js, NestJS, Laravel, PostgreSQL
-- **Web & mobile** · Angular, Flutter, Kotlin
-- **Cloud & delivery** · AWS Lambda, Google Cloud Run, Azure DevOps, Docker
-
 ## GitHub stats
 
 <a href="https://github.com/josecontilde?tab=overview"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=josecontilde&amp;theme=github_dark" alt="GitHub statistics for Jose Veliz" width="340"></a>
